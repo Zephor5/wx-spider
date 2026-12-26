@@ -8,7 +8,7 @@
     "bin": "./bin"
   },
   "author": "Ethan Zhang <unpeeled_onion@outlook.com> (http://lightthewoods.me)",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "log4js": "^0.6.33",
     "minimist": "^1.2.0",
